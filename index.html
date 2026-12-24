@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopNest - Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h2>ShopNest.</h2>
+
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#cart">My Cart</a>
+
+            <span id="cart-count">0</span>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>
+                Find Something<br>
+                <span>You'll Love.</span>
+            </h1>
+
+            <p>
+                Discover your favourite everyday essentials.
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Explore Products
+            </a>
+
+        </div>
+
+        <div class="hero-icon">
+            🛍️
+        </div>
+
+    </section>
+
+
+    <!-- Products Section -->
+
+    <section id="products">
+
+        <h2>Featured Products</h2>
+
+        <div class="product-grid" id="product-list">
+
+        </div>
+
+    </section>
+
+
+    <!-- Shopping Cart -->
+
+    <section id="cart">
+
+        <h2>Shopping Cart</h2>
+
+        <div id="cart-content"></div>
+
+        <div id="cart-summary"></div>
+
+        <button id="checkout-button">
+            Review Order
+        </button>
+
+    </section>
+
+
+    <!-- Checkout Dialog -->
+
+    <dialog id="checkout-dialog">
+
+        <h2>Order Summary</h2>
+
+        <div id="checkout-details"></div>
+
+        <p class="demo-note">
+            This is a demo. No real payment is collected.
+        </p>
+
+        <button id="close-dialog">
+            Close
+        </button>
+
+    </dialog>
+
+
+    <!-- Success Notification -->
+
+    <div id="toast" class="toast">
+
+        ✓ Product added to cart successfully!
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        © 2026 ShopNest. All Rights Reserved.
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
